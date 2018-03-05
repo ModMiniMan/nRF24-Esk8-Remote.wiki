@@ -12,4 +12,8 @@ Overall it's a relatively easy print, the case and spring arm prints without any
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/RemoteCasing.jpg)
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/RemoteCasingPrint_2.jpg)
 
-The case is held together with 4 2.2mmx12mm screws.
+The case is held together with 4 2.2mmx12mm screws and there is a slot for a wrist strap should you need it.
+
+The trigger mechanism itself holds the skate bearing and 2 x 5x8mm magnets (5mm diameter). The magnets need to be of opposing poles and if you get it wrong the remote basically will work in reverse or only in one direction, some trial and error might be needed.
+
+![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/TriggerMech_OLD.jpg)

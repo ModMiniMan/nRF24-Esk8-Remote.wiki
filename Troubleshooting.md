@@ -15,3 +15,4 @@
 **Others**
 * If the remote is reversed or goes only in one direction, flip the magnets. They need to be opposing poles.
 * You will need to calibrate both within the remote settings as well as within the VESC settings.
+* Ensure that the deadman's swith activates and deactivates as it should and the button doesn't get stuck

@@ -35,7 +35,7 @@ Some points to note:
 
 7. The hall sensor wiring with the words facing up go from 5V, GND, OUT in that order from left to right.
 
-8. The DC boost converter is soldered flat onto the PCB but the lipo charger is lifted off via pins.
+8. The DC boost converter is soldered flat onto the PCB but the lipo charger is lifted off via pins. Use the wriggle room between pins and the lipo charger to align the USB port with the hole at the bottom of the casing.
 
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/PCB_1.jpg)
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/PCB_2.jpg)
@@ -47,3 +47,11 @@ Some points to note:
 10. I solder wires directly to the 18350 lipo, you'll need an iron that can go up to 450deg for this as well as some quick hands to make sure you don't overheat the lipo. Additionally if you decided to use another kind of lipo, you might need to change the resistor on the lipo charger PCB (https://github.com/SolidGeek/nRF24-Esk8-Remote/wiki/2.-Electronics - see battery management).
 
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/Transmitter_Internals_2.jpg)
+
+11. The receiver is much simpler to put together. Again solder only the pins you need, solder the NRF module VERY CARFEULLY and make sure you shield it first. Again I leave out the 220uF cap but I use an external LC filter to clean the 5V from the VESC. Tx on the receiver goes to Rx on the VESC and vice versa. Instead of 3D printing a case, I just heat shrink the receiver.
+
+![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/Rx_NRF.jpg)
+![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/Rx_1.jpg)
+![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/Rx_HeatShrink.jpg)
+
+12. The completed PCB is held down by 4 x 2x10mm screws.

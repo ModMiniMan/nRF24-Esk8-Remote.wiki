@@ -40,3 +40,6 @@ It's also slim enough to easily fit into pockets or bags.
 Overall I'm very happy with the end results, it's a fair bit of work with many parts to order but I hope this repository helps you build your own!
 
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/DIY_Kit_1.jpg)
+
+Caveats:
+Remote is experimental and not an off the shelf product that has undergone proper testing. Build and use at your own risk. Please bench test extensively before actual use. Lastly, I highly recommend protective gear when using the remote just in case something doesn't work (many many things can go wrong)

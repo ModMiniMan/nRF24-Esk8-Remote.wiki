@@ -11,3 +11,7 @@
 * You will need to update your VESC to the latest firmware for this to work
 * You will need to manually install the latest VescUartControl - Arduino library to interface with the VESC bldc over UART (https://github.com/RollingGecko/VescUartControl/tree/VESC6)
 * Speed won't show up, press the mode switch to battery to check if telemetry is working
+
+**Others**
+* If the remote is reversed or goes only in one direction, flip the magnets. They need to be opposing poles.
+* You will need to calibrate both within the remote settings as well as within the VESC settings.

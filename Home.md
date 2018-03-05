@@ -9,7 +9,7 @@ I ended up hacking a mini remote to hold the electronics in SolidGeek's design b
 
 I also really hated the fact that there are a million and one wires to individually solder between all the various components. Thus I began my journey to build my own based on SolidGeek's initial schematic with a goal of sharing it with the esk8 community. The idea was simple, build a decent sized trigger style ambidextrous remote with telemetry and a deadman's switch as a safety feature. The last point was made painfully clear to me after my finger got caught in the gears when I accidentally bumped the trigger in my old remote.
 
-This started designing my own custom PCB to hold the electronics (https://easyeda.com/ervinelin/New_Project-35f7bf3537744cda8e1064904f6a78a5), which is a completely new adventure for me. I made some minor mistakes along the way but I am glad it worked out. The latest versions have corrected these mistakes.
+To do this, I started designing my own custom PCB to hold the electronics (https://easyeda.com/ervinelin/New_Project-35f7bf3537744cda8e1064904f6a78a5), which is a completely new adventure for me. I made some minor mistakes along the way but I am glad it worked out. The latest versions have corrected these mistakes.
 
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/Schematic.jpg)
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/PCBs.jpg)

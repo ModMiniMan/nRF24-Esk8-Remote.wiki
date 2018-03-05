@@ -1,7 +1,7 @@
-*** Home**
+Home
 
-*** 3D Printed Case**
+3D Printed Case
 
-*** Electronics**
+Electronics
 
-*** Troubleshooting**
+Troubleshooting

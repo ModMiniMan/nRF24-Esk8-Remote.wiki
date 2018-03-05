@@ -5,3 +5,9 @@
 * I've had issues with the receiver requiring a hard reset in order for it to connect, it seems like it's related to dirty power from the VESC (usb power works fine). As such I recommend adding an LC filter to clean the power from the VESC.
 
 ![](https://github.com/ModMiniMan/nRF24-Esk8-Remote/blob/master/images/LC_Filter.jpg)
+
+**No Telemetry**
+* Make sure you connect the Tx on the receiver to the Rx on the VESC and vice versa
+* You will need to update your VESC to the latest firmware for this to work
+* You will need to manually install the latest VescUartControl - Arduino library to interface with the VESC bldc over UART (https://github.com/RollingGecko/VescUartControl/tree/VESC6)
+* Speed won't show up, press the mode switch to battery to check if telemetry is working
